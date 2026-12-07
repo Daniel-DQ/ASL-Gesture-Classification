@@ -39,10 +39,6 @@ An end-to-end computer vision pipeline that classifies 26 American Sign Language
 ```text
 ├── notebooks/
 │   └── asl_gesture_classification.ipynb
-├── assets/
-│   ├── eda_distributions.png
-│   ├── augmentations.png
-│   └── confusion_matrix.png
 └── README.md
 ```
 
